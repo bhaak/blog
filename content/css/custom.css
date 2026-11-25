@@ -29,6 +29,42 @@ header {
   box-shadow: inset 0 0 1.1px 0px var(--background-color);
 }
 
+/* Generic button styling for interactive post demos. Wrap the buttons in a
+   container with the demo-buttons class to opt in. */
+.demo-buttons button {
+  width: 10rem;
+  padding: 0.45rem 0.75rem;
+  /* The button background is a fixed dark colour in both themes, so the text
+     must stay light regardless of the theme's foreground colour. */
+  color: #eeeeee;
+  font: inherit;
+  font-size: 0.85em;
+  background: var(--color-menu-bg);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: background-color 0.1s linear, border-color 0.1s linear;
+}
+
+.demo-buttons button[aria-pressed="true"] {
+  background: var(--highlight-color);
+  border-color: var(--highlight-color);
+  /* White reaches AA contrast on the highlight colour in both themes. */
+  color: #ffffff;
+}
+
+.demo-buttons button:hover,
+.demo-buttons button:focus-visible {
+  background: var(--highlight-color);
+  border-color: var(--highlight-color);
+  /* White reaches AA contrast on the highlight colour in both themes. */
+  color: #ffffff;
+}
+
+.demo-buttons button:focus-visible {
+  outline: 2px solid var(--highlight-color);
+  outline-offset: 2px;
+}
+
 pre {
   border-width: 0px;
   border-radius: 0.5rem;

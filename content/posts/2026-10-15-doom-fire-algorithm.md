@@ -105,25 +105,6 @@ and all hotspots.
     text-align: right;
   }
 
-  #doom-fire-actions button {
-    width: 10rem;
-    padding: 0.45rem 0.75rem;
-    color: var(--color-inverse-text);
-    font: inherit;
-    font-size: 0.85em;
-    background: var(--color-menu-bg);
-    border: 1px solid var(--color-border);
-    cursor: pointer;
-    transition: background-color 0.1s linear, border-color 0.1s linear;
-  }
-
-  #doom-fire-actions button:hover,
-  #doom-fire-actions button:focus-visible {
-    background: var(--highlight-color);
-    border-color: var(--highlight-color);
-  }
-
-  #doom-fire-actions button:focus-visible,
   #doom-fire-controls input[type="range"]:focus-visible {
     outline: 2px solid var(--highlight-color);
     outline-offset: 2px;
@@ -159,7 +140,7 @@ and all hotspots.
     <input id="doom-fire-framerate" type="range" min="1" max="120" step="1" value="25">
   </div>
 </div>
-<div id="doom-fire-actions">
+<div id="doom-fire-actions" class="demo-buttons">
   <button id="doom-fire-reset" type="button">Reset</button>
   <button id="doom-fire-grid-toggle" type="button" aria-pressed="true">Hide grid</button>
   <button id="doom-fire-rendering-toggle" type="button" aria-pressed="true">Auto rendering</button>
