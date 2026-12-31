@@ -1,0 +1,7 @@
+{{- $path := .Get 0 -}}
+{{- with resources.Get $path -}}
+  {{- $js := . | minify | fingerprint -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- else -}}
+  {{- errorf "js shortcode: asset %q not found" $path -}}
+{{- end -}}
